@@ -1,0 +1,26 @@
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background: #c8dce2;
+    padding: 10px;
+}
+.tarjeta{
+    background: #567eb9;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+}
+body {
+    margin:0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #000000;
+    background: #ffffff;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+}
+header, nav, footer {
+padding: 16 px;
+}
